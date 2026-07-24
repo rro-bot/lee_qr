@@ -1,0 +1,31 @@
+========================================================
+  COMPILAR EL APK EN LA NUBE (sin instalar nada)
+========================================================
+
+REQUISITO: una cuenta gratuita en github.com
+
+PASOS:
+
+1. Entra a github.com -> New repository -> nombre "lector-qr" -> Create.
+
+2. En la pagina del repo vacio, clic en "uploading an existing file".
+
+3. Descomprime este ZIP en tu PC y arrastra TODO el contenido
+   (las carpetas app/, gradle/, .github/ y los archivos .gradle)
+   a la zona de subida. Commit changes.
+
+4. Ve a la pestania "Actions" del repo. Veras el proceso "Build APK"
+   ejecutandose. Espera 3-5 minutos hasta que aparezca el check verde.
+
+5. Clic en ese proceso -> baja hasta "Artifacts" -> descarga "app-debug".
+   Dentro esta el archivo app-debug.apk.
+
+6. Pasa el .apk al celular e instalalo
+   (activa "Instalar apps de origenes desconocidos").
+
+========================================================
+NOTA: la URL ya esta fijada en
+      app/src/main/java/com/lector/qr/MainActivity.java
+      https://www.cursoslaborales.cl/lee_qr.php
+      Si cambia, editala alli y vuelve a subir (recompila solo).
+========================================================
